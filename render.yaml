@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: render-115-test
+    env: python
+    region: frankfurt
+    plan: free
+    buildCommand: "echo ok"
+    startCommand: "python app.py"
